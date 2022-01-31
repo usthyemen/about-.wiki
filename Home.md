@@ -1,4 +1,4 @@
-Welcome to the about- wiki!
+
 **University of Science and Technology Hospital** (USTH) is one of the biggest and poineer hospital in Yemen and Horn of Africa, which happened by developing and updating the equipments continously.
 
 USTH Yemen always work to expand its departments which go with the updates of international medical field ,with a high efficient cadres.
